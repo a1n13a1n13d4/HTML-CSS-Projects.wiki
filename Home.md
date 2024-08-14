@@ -23,4 +23,3 @@ Your feedback is welcome! Feel free to explore my other open source projects lik
 - [LinkedIn](https://www.linkedin.com/in/anands37/)
 - [Email](mailto:sanand@gmail.com?subject=About%20Recruitments%202K24%20project%20and%20Symposium%202K24%20project)
 
-Thank you for visiting! 🚀
