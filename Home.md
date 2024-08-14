@@ -2,7 +2,7 @@
 
 ## 🌟 Journey of Practice: HTML & CSS - Day 61 Completed! 🌟
 
-I am excited to share that I have completed 61 days of hands-on practice with HTML and CSS, guided by the [CodingLab YouTube channel](https://www.youtube.com/c/CodingLab)! 🎉
+I am blithe to share that I have completed 61 days of hands-on practice with HTML and CSS, guided by the [CodingLab YouTube channel](https://www.youtube.com/c/CodingLab)! 🎉
 
 ## 📚 About This Repository
 
